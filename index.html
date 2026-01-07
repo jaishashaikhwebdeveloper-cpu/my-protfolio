@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaisha | Portfolio</title>
+
+  <!-- Google Font (backup for Impact) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ---------- GLOBAL FIXES ---------- */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Container helper */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* ---------- ABOUT SECTION ---------- */
+.about1 {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  .about1 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about1 img {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .about p {
+    padding: 20px;
+  }
+}
+
+/* ---------- SKILLS IMAGES ---------- */
+.skillsimage {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.skillsimage div {
+  width: 100%;
+  max-width: 300px;
+  padding: 0 !important;
+  text-align: center;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  justify-content: flex-start;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    background-position: center;
+    padding-top: 140px;
+  }
+
+  .hero-text h2 {
+    font-size: 36px;
+  }
+
+  .typing {
+    font-size: 20px;
+  }
+}
+
+/* ---------- SERVICES ---------- */
+.services-grid {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .service-card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+/* ---------- CONTACT ---------- */
+@media (max-width: 768px) {
+  .contact-content-grid {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .contact-form .form-row {
+    flex-direction: column;
+  }
+}
+
+/* ---------- NAVBAR ---------- */
+@media (max-width: 600px) {
+  nav a {
+    font-size: 16px;
+    margin: 8px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+}
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Impact, sans-serif;
+      background: #0b0b0f;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    :root {
+      --purple: #601f7c;
+      --dark: #0b0b0f;
+    }
+
+    /* NAVBAR */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.7);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      z-index: 1000;
+    }
+
+    header h1 {
+      color: var(--purple);
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 25px;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--purple);
+    }
+
+    /* HERO */
+    section {
+      padding: 120px 60px;
+      min-height: 100vh;
+    
+    }
+
+    .hero {
+      display: flex;
+      align-items: left;
+       background-image: url("/main.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+    }
+
+    .hero-text h2 {
+      font-size: 60px;
+    }
+
+    .hero-text span {
+      color: var(--purple);
+    }
+
+    .typing {
+      font-size: 30px;
+      margin-top: 20px;
+      border-right: 3px solid var(--purple);
+      display: inline-block;
+      padding-right: 5px;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .hero-btn {
+      margin-top: 30px;
+      padding: 12px 30px;
+      border: 2px solid var(--purple);
+      background: transparent;
+      color: #fff;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero-btn:hover {
+      background: var(--purple);
+    }
+
+    /* ABOUT */
+    .about1{
+        display: flex;
+        gap:20px;
+    }
+    .about1 img{
+     width: 500px;
+     height: 300px;
+    }
+    
+    .about h2,
+    .projects h2,
+    .contact h2 {
+      font-size: 40px;
+      margin-bottom: 20px;
+      color: var(--purple);
+    }
+
+    .about p {
+      max-width: 700px;
+      font-family: 'Montserrat', sans-serif;
+      line-height: 1.9;
+      font-size: 18px;
+      padding: 50px;
+    }
+
+    /* PROJECTS */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+   
+    .project-card {
+      background: #111;
+      padding: 25px;
+      border-radius: 15px;
+      transition: 0.4s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 30px rgba(139,92,246,0.4);
+    }
+
+    .project-card h3 {
+      color: var(--purple);
+      margin-bottom: 10px;
+    }
+
+    /* MY SERVICES */
+
+    /* --- Services Section Styling --- */
+.services-section {
+    padding: 80px 0 100px;
+    text-align: center;
+    color:  #601f7c;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.section-subtitle {
+    color: var(--accent-blue);
+    font-size: 1.1rem;
+    font-style: italic;
+    margin-bottom: 50px;
+}
+
+.services-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; 
+}
+
+.service-card {
+    background-color: var(--card-bg);
+    padding: 40px 25px;
+    width: 300px;
+    border-radius: 5px;
+    border: 1px solid transparent; 
+    transition: all 0.4s ease;
+    text-align: left;
+    min-height: 380px; 
+    display: flex;
+    flex-direction: column;
+}
+
+/* Hover effect from the image (subtle border and lift) */
+.service-card:hover {
+    border-color: var(--accent-blue);
+    box-shadow: 0 0 15px rgba(52, 152, 219, 0.4);
+    transform: translateY(-5px);
+}
+
+.icon-wrapper {
+    display: inline-block;
+    margin-bottom: 20px;
+    /* Creating the effect of the icon cutting into a blue underline */
+    border-bottom: 3px solid var(--accent-blue);
+    line-height: 0; /* Important for positioning the text/icon relative to the border */
+}
+
+.icon {
+    font-size: 2.5rem;
+    color: var(--accent-blue);
+    display: block;
+    line-height: 1.2; /* Adjust vertical alignment */
+}
+
+.service-card h3 {
+    color: var(--accent-blue);
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #cccccc;
+    font-size: 0.95rem;
+    flex-grow: 1; /* Ensures cards maintain uniform height */
+}
+
+/* --- Scroll Top Button (For the bottom-right arrow) --- */
+.scroll-top-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--accent-blue);
+    color: var(--text-color);
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    text-align: center;
+    line-height: 35px;
+    font-size: 1.2rem;
+    opacity: 0.9;
+    z-index: 100;
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 1024px) {
+    .services-grid {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 992px) {
+    /* Stack cards vertically on smaller screens */
+    .services-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .service-card {
+        width: 80%;
+        max-width: 450px;
+    }
+    
+    /* Adjust header for better mobile layout */
+    header {
+        flex-direction: column;
+        padding: 15px 5%;
+    }
+    nav ul {
+        padding-top: 10px;
+    }
+    nav ul li {
+        margin: 0 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .section-title {
+        font-size: 2rem;
+    }
+    .service-card {
+        width: 95%;
+    }
+}
+
+    /* CONTACT */
+   /* --- Contact Section Styling --- */
+.contact-section {
+    padding: 80px 0 100px;
+    text-align: center;
+    color: #601f7c;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.section-subtitle {
+    color: var(--accent-purple);
+    font-size: 1.1rem;
+    font-style: italic;
+    margin-bottom: 50px;
+}
+
+.contact-content-grid {
+    display: flex;
+    gap: 50px;
+    text-align: left;
+    background-color: var(--dark-card-bg); /* Dark background for the whole section block */
+    padding: 40px;
+    border-radius: 8px;
+}
+
+/* --- Contact Info (Left Side) --- */
+.contact-info {
+    flex: 1;
+    padding-right: 30px;
+}
+
+.contact-info h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: var(--accent-purple);
+}
+
+.contact-info .intro-text {
+    color: var(--light-gray);
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.info-item .icon {
+    color: var(--accent-purple);
+    font-size: 1.8rem;
+    margin-right: 15px;
+    /* Use a background/box for a boxed icon look if desired: 
+    background-color: #222; 
+    padding: 5px 10px;
+    border-radius: 4px;
+    */
+}
+
+.info-item .details p:first-child {
+    font-size: 0.85rem;
+    color: var(--light-gray);
+    margin-bottom: 2px;
+}
+
+.info-item .details .data {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+/* --- Contact Form (Right Side) --- */
+.contact-form {
+    flex: 2;
+}
+
+.contact-form h3 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: var(--accent-purple);
+}
+
+.contact-form form input[type="text"],
+.contact-form form input[type="email"],
+.contact-form form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #333;
+    background-color: #222;
+    color: var(--text-color);
+    border-radius: 4px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.contact-form form input:focus,
+.contact-form form textarea:focus {
+    border-color: var(--accent-purple);
+}
+
+.contact-form .form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.contact-form .form-row input {
+    flex: 1;
+}
+
+.contact-form form textarea {
+    resize: vertical;
+}
+
+.send-button {
+    background-color: var(--accent-purple);
+    color: var(--text-color);
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.send-button:hover {
+    background-color: #601f7c; /* Slightly darker purple on hover */
+}
+
+/* --- Scroll Top Button --- */
+.scroll-top-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--accent-purple);
+    color: var(--text-color);
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    text-align: center;
+    line-height: 35px;
+    font-size: 1.2rem;
+    opacity: 0.9;
+    z-index: 100;
+}
+
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 992px) {
+    .contact-content-grid {
+        flex-direction: column;
+        gap: 30px;
+        padding: 30px;
+    }
+
+    .contact-form, .contact-info {
+        padding-right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .contact-form .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #050507;
+    }
+
+    /* ANIMATIONS */
+    .fade {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: 1s;
+    }
+
+    .fade.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 768px) {
+      header {
+        padding: 12px 20px;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      nav {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      section {
+        padding: 100px 20px;
+      }
+
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text h2 {
+        font-size: 38px;
+      }
+
+      .typing {
+        font-size: 22px;
+      }
+
+      .hero-btn {
+        margin: 0 auto;
+        display: block;
+      }
+
+      .about p {
+        font-size: 16px;
+      }
+    }
+      section {
+        padding: 100px 25px;
+      }
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-text h2 {
+        font-size: 42px;
+      }
+    
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Jaisha</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-text fade">
+      <h2>Hi, I'm <span>Jaisha</span></h2>
+      <div class="typing" id="typing"></div>
+      <br><br>
+      <a href="cv.html"><button class="hero-btn">Download CV</button></a>
+      
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about fade" id="about">
+      <h2>About Me</h2>
+    <div class="about1">
+        <br>
+        <p>
+            I am Jaisha, a passionate web developer who loves creating modern,
+            animated and user-friendly websites using HTML, CSS, JavaScript and React.
+        </p>
+        <img src="/images.jpg" alt="">
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects fade" id="projects">
+    <h2>My Skills</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>programer</h3>
+       
+      </div>
+      <div class="project-card">
+        <h3>DIT/CIT</h3>
+      </div>
+    </div>
+    <div style="display: flex;gap: 100px;" class="skillsimage">
+        <div style="width: 500px; height: 200px; padding-left: 150px;padding-top: 50px;" class="rr">
+            <img src="/programer.webp" alt="">
+        </div>
+        
+        <div style="width: 500px; height: 200px; padding-left: 150px;padding-top: 50px;" class="pp">
+            <img src="/programer.webp" alt="">
+        </div>
+        
+  </section>
+
+<!-- MY SERVICES  -->
+
+  <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title">My services</h2>
+            <p class="section-subtitle">— what i provide</p>
+
+            <div class="services-grid">
+                
+                <div class="service-card">
+                    <div class="icon-wrapper">
+                        <span class="icon">&#x1f58c;</span> 
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Web development, also known as website development, refers to the tasks associated with creating, building, and maintaining websites and web run online on a browser.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-wrapper">
+                        <span class="icon">&#x1f4ca;</span>
+                    </div>
+                    <h3>CIT</h3>
+                    <p>(CIT) is the use and study of computers, networks, computer languages and databases within an organization to solve real problems.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-wrapper">
+                        <span class="icon">&lt;/&gt;</span>
+                    </div>
+                    <h3>DIT</h3>
+                    <p>(DIT) – 1 Year Diploma. The Course aims to produced the trained man-power in the field of Information Technology to fulfill employment requirement of IT</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    
+    <a href="#" class="scroll-top-button">&#9650;</a>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact me</h2>
+            <p class="section-subtitle">— get in touch</p>
+
+            <div class="contact-content-grid">
+                
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p class="intro-text">
+                        I am always happy to talk about new projects work together or 
+                        answer any questions you have about my work. Contact with me.
+                    </p>
+
+                    <div class="info-item">
+                        <span class="icon">&#x1f464;</span> 
+                        <div class="details">
+                            <p>Name</p>
+                            <p class="data">Jaisha</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="icon">&#x1f4cd;</span> 
+                        <div class="details">
+                            <p>Address</p>
+                            <p class="data">Nawabshah, Sindh</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="icon">&#x2709;</span> 
+                        <div class="details">
+                            <p>Email</p>
+                            <p class="data">jaishashaikhwebdeveloper@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Message me</h3>
+                    <form action="#" method="POST">
+                        <div class="form-row">
+                            <input type="text" name="name" placeholder="Name" required>
+                            <input type="email" name="email" placeholder="Email" required>
+                        </div>
+                        <input type="text" name="subject" placeholder="Subject" required>
+                        <textarea name="message" placeholder="Message..." rows="6" required></textarea>
+                        
+                        <button type="submit" class="send-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="#" class="scroll-top-button">&#9650;</a>
+  <footer>
+    <p>© 2025 Jaisha | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    /* Typing Effect */
+    const text = "Web Developer | Frontend Designer | Coder";
+    let index = 0;
+    const typing = document.getElementById("typing");
+
+    function type() {
+      if (index < text.length) {
+        typing.innerHTML += text.charAt(index);
+        index++;
+        setTimeout(type, 100);
+      }
+    }
+    type();
+
+    /* Scroll Animation */
+    const fades = document.querySelectorAll('.fade');
+    window.addEventListener('scroll', () => {
+      fades.forEach(fade => {
+        const pos = fade.getBoundingClientRect().top;
+        if (pos < window.innerHeight - 100) {
+          fade.classList.add('show');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
